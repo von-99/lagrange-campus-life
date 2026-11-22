@@ -1,0 +1,13 @@
+/* General page layout */
+body{font-family:Arial,sans-serif;background:#f4f6f8;color:#222;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+/* Hero section */
+.hero{background:#173d70;color:white;padding:80px 20px}
+/* Card and button styles */
+.card{border-radius:12px;box-shadow:0 3px 8px rgba(0,0,0,.1)}
+.btn-primary,.bg-primary{background-color:#173d70!important;border-color:#173d70!important}
+.btn-primary:hover{background-color:#102b50!important}
+/* Footer */
+footer{background:#173d70;color:white}
+/* Mobile styling */
+@media(max-width:600px){.hero{padding:40px 15px}h1{font-size:1.8rem}.navbar-brand{font-size:1rem}}
