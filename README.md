@@ -16,3 +16,6 @@ Push the files to a public GitHub repository, then open Settings > Pages and dep
 
 ## Notes
 Sample events are fictional. This is not an official LaGrange College website.
+
+## MVP Testing
+The app includes Home, Events, and Resources pages, interactive buttons, and a weather API.
